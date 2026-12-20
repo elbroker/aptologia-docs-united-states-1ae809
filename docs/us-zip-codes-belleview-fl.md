@@ -1,0 +1,12 @@
+# Belleview, FL ZIP Code: 34420 (Map)
+
+> The ZIP code for Belleview, FL is 34420, in Marion County. 19,465 people live in it.
+
+## What the data shows
+
+1. The ZIP code for Belleview, FL is 34420, in Marion County. 19,465 people live in it.
+2. What is the ZIP code for Belleview, FL? 34420.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/zip-codes/belleview-fl](https://www.aptologia.com/us/zip-codes/belleview-fl)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
