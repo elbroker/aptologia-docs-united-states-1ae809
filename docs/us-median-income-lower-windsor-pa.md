@@ -1,0 +1,13 @@
+# Lower Windsor, PA Median Household Income: $87,090
+
+> The median household in Lower Windsor, PA makes $87,090 a year, 12% more than in Pennsylvania. Typical rent takes 12% of it.
+
+## At a glance
+
+1. What is the median household income in Lower Windsor, PA? $87,090 a year, or $7,258 a month.
+2. What income do you need to rent in Lower Windsor? About $35,880 a year for the typical rent of $897, if rent is 30% of income.
+3. The median household in Lower Windsor, PA makes $87,090 a year, 12% more than in Pennsylvania. Typical rent takes 12% of it.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/median-income/lower-windsor-pa](https://www.aptologia.com/us/median-income/lower-windsor-pa)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
